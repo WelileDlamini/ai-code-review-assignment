@@ -4,7 +4,7 @@
 
 ## Candidate
 - Name: Welile Ndabenhle Dlamini
-- Approximate time spent: 65 minutes
+- Approximate time spent: 66 minutes
 
 ---
 
